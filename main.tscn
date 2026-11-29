@@ -1,8 +1,13 @@
 [gd_scene format=3 uid="uid://ba0loffiekj7p"]
 
+[ext_resource type="Script" uid="uid://tv7elo5g0rw7" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://eihiengoq632" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bn7jvpygvl802" path="res://enemy.tscn" id="3_h2yge"]
 
 [node name="Main" type="Node2D" unique_id=440319627]
+script = ExtResource("1_0xm2m")
 
 [node name="Player" parent="." unique_id=223689069 instance=ExtResource("1_ig7tw")]
 position = Vector2(400, 300)
+
+[node name="Enemy" parent="." unique_id=2119721294 instance=ExtResource("3_h2yge")]

@@ -8,7 +8,7 @@ func _ready():
 func _draw():
 	draw_circle(Vector2.ZERO,16,Color.DODGER_BLUE)
 
-func _physics_process(delta):
+func _physics_process(_delta):
 	var direction = Input.get_vector(
 		"ui_left",
 		"ui_right",
