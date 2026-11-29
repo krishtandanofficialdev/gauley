@@ -4,4 +4,5 @@ extends Node2D
 
 func _ready():
 	enemy.player = player
+	player.global_position = Vector2(200,300)
 	enemy.global_position = Vector2(600,300)

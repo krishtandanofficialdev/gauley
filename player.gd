@@ -1,6 +1,9 @@
 extends CharacterBody2D
 
 @export var speed: float = 300.0
+@export var max_health: int = 100
+
+var health: int
 
 func _ready():
 	queue_redraw()
@@ -17,3 +20,15 @@ func _physics_process(_delta):
 	)
 	velocity = direction * speed
 	move_and_slide()
+func take_damage(amount:int):
+	if health <=0:
+		return
+	health = max(health - amount,0)
+	print("player health: ", health)
+	if health <=0:
+		die()
+
+func die():
+	print("player died")
+	set_physics_process(false)
+	
